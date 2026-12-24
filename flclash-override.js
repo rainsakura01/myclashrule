@@ -1,7 +1,7 @@
 // 由 Clash Verge Rev 全局扩展配置 (Merge.yaml) 迁移并升级规则集
 // 规则集已从归档的 blackmatrix7/ios_rule_script 迁移至持续维护的 MetaCubeX/meta-rules-dat (.mrs) 与 Loyalsoldier/clash-rules
 
-const main = (config) => {
+function main(config) {
   config["ipv6"] = true;
   config["tcp-concurrent"] = true;
 
@@ -411,4 +411,4 @@ const main = (config) => {
 ];
 
   return config;
-};
+}
