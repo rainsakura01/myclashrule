@@ -105,6 +105,14 @@ function main(config) {
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs",
     "path": "./ruleset/MetaCubeX/apple-domain.mrs"
   },
+  "github": {
+    "type": "http",
+    "format": "mrs",
+    "interval": 86400,
+    "behavior": "domain",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs",
+    "path": "./ruleset/MetaCubeX/github.mrs"
+  },
   "microsoft": {
     "type": "http",
     "format": "mrs",
@@ -395,6 +403,7 @@ function main(config) {
   "RULE-SET,google-domain,谷歌服务",
   "RULE-SET,google-ip,谷歌服务,no-resolve",
   "RULE-SET,apple-domain,苹果服务",
+  "RULE-SET,github,节点选择",
   "RULE-SET,microsoft,微软服务",
   "RULE-SET,steam,Steam",
   "RULE-SET,gfw,节点选择",
